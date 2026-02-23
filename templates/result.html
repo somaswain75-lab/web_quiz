@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+</head>
+<body>
+
+    <h1>Quiz Result</h1>
+
+    <h2>Your Score: {{ score }} / 10</h2>
+    <h2>Percentage: {{ percentage }}%</h2>
+
+    {% if percentage >= 80 %}
+        <h3>Excellent Work! 🎉</h3>
+    {% elif percentage >= 50 %}
+        <h3>Good Job 👍</h3>
+    {% else %}
+        <h3>Keep Practicing 💪</h3>
+    {% endif %}
+
+    <br>
+    <a href="/">Try Again</a>
+
+</body>
+</html>

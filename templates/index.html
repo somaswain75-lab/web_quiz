@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz</title>
+</head>
+<body>
+
+    <h1>Online Quiz</h1>
+
+    <form method="POST">
+
+        {% for q in questions %}
+            <h3>{{ loop.index }}. {{ q.question }}</h3>
+
+            {% set outer_index = loop.index0 %}
+
+            {% for option in q.options %}
+                <input type="radio" name="q{{ outer_index }}" value="{{ option }}" required>
+                {{ option }} <br>
+            {% endfor %}
+            <br>
+        {% endfor %}
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+
+</body>
+</html>
